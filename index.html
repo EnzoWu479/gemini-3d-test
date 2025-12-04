@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Interactive 3D Particles</title>
+    <link rel="stylesheet" href="./src/style.css" />
+  </head>
+  <body>
+    <div id="app"></div>
+    
+    <!-- Hidden video element for MediaPipe -->
+    <video id="input_video" style="display: none;"></video>
+
+    <!-- UI Overlay -->
+    <div id="ui-container">
+      <div class="panel">
+        <h3>Templates</h3>
+        <div class="button-group">
+          <button data-template="heart">Heart</button>
+          <button data-template="flower">Flower</button>
+          <button data-template="saturn">Saturn</button>
+          <button data-template="fireworks">Fireworks</button>
+          <button data-template="sphere">Sphere</button>
+        </div>
+      </div>
+      
+      <div class="panel">
+        <h3>Color</h3>
+        <input type="color" id="color-picker" value="#ffffff">
+      </div>
+
+      <div class="status-panel">
+        <p>Status: <span id="status-text">Initializing...</span></p>
+        <p class="instruction">Show both hands to control scale.</p>
+      </div>
+    </div>
+
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
